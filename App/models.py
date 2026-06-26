@@ -25,7 +25,7 @@ class Taking(Base):
     __tablename__ = "takings"
     id = Column(Integer, primary_key=True, index=True)
     schedule_id = Column(Integer, ForeignKey("schedules.id"), nullable=False)
-    taken_time = Column(DateTime, nullable=False)  # Время приема (округленное)
+    taken_time = Column(DateTime, nullable=False)
     is_taken = Column(Boolean, default=False)
-    taken_at = Column(DateTime(timezone=True), nullable=True)  # Фактическое время приема
+    taken_at = Column(DateTime(timezone=True), nullable=True)
     schedule = relationship("Schedule", back_populates="takings")
