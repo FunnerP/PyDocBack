@@ -1,11 +1,9 @@
 from fastapi import FastAPI, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
-from typing import List, Optional
-from datetime import datetime
+from typing import List
 
 from App import models, schemas, crud
 from App.database import engine, get_db
-from config import settings
 
 models.Base.metadata.create_all(bind=engine)
 

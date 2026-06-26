@@ -3,7 +3,7 @@ from datetime import datetime, timedelta
 from typing import List, Optional
 
 from App import models, schemas
-from App.utils import calculate_takings_for_day, is_within_day
+from App.utils import calculate_takings_for_day
 from config import settings
 
 

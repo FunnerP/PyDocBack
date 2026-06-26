@@ -12,10 +12,6 @@ def round_time_to_minutes(dt: datetime, minutes: int = settings.ROUND_MINUTES) -
 
     return rounded_time
 
-def is_within_day(dt: datetime) -> bool:
-    hour = dt.hour
-    return settings.DAY_START_HOUR <= hour < settings.DAY_END_HOUR
-
 def get_next_taking_time(base_time: datetime, frequency_minutes: int,
                          day_start: int = settings.DAY_START_HOUR,
                          day_end: int = settings.DAY_END_HOUR) -> Optional[datetime]:
